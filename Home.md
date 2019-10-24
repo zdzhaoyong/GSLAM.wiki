@@ -1,7 +1,4 @@
 Welcome to the GSLAM wiki!
 
-
-### [Download and Install](./markdown/install.md)
-### [Get Started](./markdown/started.md)
-### [API Documentation](http://zdzhaoyong.github.io/GSLAM/html/)
+This page is not implemented, please go to: https://zdzhaoyong.github.io/GSLAM/
 
